@@ -1,0 +1,4 @@
+specialty,released_hours_month,usable_hours_month,bed_capacity_case_equivalents,demand_cap_cases,staff_cap_cases,additional_case_equivalents_month,incremental_revenue_month_inr,incremental_variable_cost_month_inr,incremental_contribution_month_inr,binding_constraint
+General medicine,420.8404833333334,210.4202416666667,2.922503356481482,6.0,4,2.922503356481482,189962.71817129632,125667.64432870373,64295.073842592596,Reusable bed capacity
+General surgery,344.73575,172.367875,2.051998511904762,5.0,4,2.051998511904762,174419.87351190476,114911.91666666667,59507.95684523809,Reusable bed capacity
+Orthopaedics,195.3968,97.6984,1.0176916666666667,4.0,3,1.0176916666666667,111946.08333333333,74291.49166666667,37654.59166666666,Reusable bed capacity

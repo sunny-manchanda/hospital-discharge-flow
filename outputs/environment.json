@@ -1,0 +1,6 @@
+{
+  "python": "3.12.14",
+  "reportlab": "4.4.9",
+  "core_dependencies": "Python standard library",
+  "notebook_execution": "Python cell execution with captured stdout; no Jupyter kernel required"
+}

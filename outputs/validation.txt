@@ -1,0 +1,25 @@
+test_cash_skips_insurer_even_with_populated_insurance_fields (test_model.DischargeTests.test_cash_skips_insurer_even_with_populated_insurance_fields) ... ok
+test_cash_unaffected_by_insurer_query_intervention (test_model.DischargeTests.test_cash_unaffected_by_insurer_query_intervention) ... ok
+test_components_reconcile_without_overlap (test_model.DischargeTests.test_components_reconcile_without_overlap) ... ok
+test_demand_and_staffing_caps_bind (test_model.DischargeTests.test_demand_and_staffing_caps_bind) ... ok
+test_duplicate_id_and_corrupt_timestamp_rejected (test_model.DischargeTests.test_duplicate_id_and_corrupt_timestamp_rejected) ... ok
+test_financial_reconciliation (test_model.DischargeTests.test_financial_reconciliation) ... ok
+test_foregone_billing_can_reverse_business_case (test_model.DischargeTests.test_foregone_billing_can_reverse_business_case) ... ok
+test_hand_calculated_combined_intervention (test_model.DischargeTests.test_hand_calculated_combined_intervention) ... ok
+test_hand_calculated_parallel_timeline (test_model.DischargeTests.test_hand_calculated_parallel_timeline) ... ok
+test_invalid_economic_assumptions_rejected (test_model.DischargeTests.test_invalid_economic_assumptions_rejected) ... ok
+test_invalid_reduction_and_negative_wait_rejected (test_model.DischargeTests.test_invalid_reduction_and_negative_wait_rejected) ... ok
+test_mandatory_service_times_and_clinical_clearance_unchanged (test_model.DischargeTests.test_mandatory_service_times_and_clinical_clearance_unchanged) ... ok
+test_negative_unit_margin_does_not_create_additional_activity (test_model.DischargeTests.test_negative_unit_margin_does_not_create_additional_activity) ... ok
+test_quantiles_match_hand_example (test_model.DischargeTests.test_quantiles_match_hand_example) ... ok
+test_reproducibility_and_timestamp_validation (test_model.DischargeTests.test_reproducibility_and_timestamp_validation) ... ok
+test_scenarios_only_improve_modelled_time (test_model.DischargeTests.test_scenarios_only_improve_modelled_time) ... ok
+test_summary_can_remain_binding_after_bill_improvement (test_model.DischargeTests.test_summary_can_remain_binding_after_bill_improvement) ... ok
+test_zero_demand_has_no_revenue_and_retains_cost (test_model.DischargeTests.test_zero_demand_has_no_revenue_and_retains_cost) ... ok
+test_zero_intervention_reproduces_baseline (test_model.DischargeTests.test_zero_intervention_reproduces_baseline) ... ok
+test_zero_reuse_has_no_incremental_admissions (test_model.DischargeTests.test_zero_reuse_has_no_incremental_admissions) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.076s
+
+OK

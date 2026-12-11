@@ -1,0 +1,515 @@
+{
+  "data_status": "FULLY SYNTHETIC - independent portfolio case, not a client engagement",
+  "baseline": {
+    "records": 600,
+    "mean_exit_hours": 6.206589166666666,
+    "median_exit_hours": 5.871166666666667,
+    "p90_exit_hours": 8.849883333333334,
+    "mean_bed_ready_hours": 7.124694166666667,
+    "p90_bed_ready_hours": 9.85065,
+    "mean_segments_hours": {
+      "readiness_segment": 3.917063055555556,
+      "insurer_segment": 1.4989522222222222,
+      "exit_segment": 0.7905738888888888,
+      "turnaround_segment": 0.9181050000000001
+    },
+    "critical_readiness_branch_counts": {
+      "Pharmacy + billing": 595,
+      "Summary": 5
+    }
+  },
+  "by_payer": {
+    "Cash": {
+      "records": 201,
+      "mean_exit_hours": 4.878733830845771,
+      "median_exit_hours": 4.6271666666666675,
+      "p90_exit_hours": 6.701833333333335,
+      "mean_bed_ready_hours": 5.782836650082919,
+      "p90_bed_ready_hours": 7.942333333333334,
+      "mean_segments_hours": {
+        "readiness_segment": 4.070872305140962,
+        "insurer_segment": 0.0,
+        "exit_segment": 0.8078615257048093,
+        "turnaround_segment": 0.9041028192371476
+      },
+      "critical_readiness_branch_counts": {
+        "Pharmacy + billing": 199,
+        "Summary": 2
+      }
+    },
+    "Insurance": {
+      "records": 399,
+      "mean_exit_hours": 6.875508771929825,
+      "median_exit_hours": 6.533666666666666,
+      "p90_exit_hours": 9.189599999999999,
+      "mean_bed_ready_hours": 7.8006675020885545,
+      "p90_bed_ready_hours": 10.197599999999998,
+      "mean_segments_hours": {
+        "readiness_segment": 3.839580200501253,
+        "insurer_segment": 2.254063492063492,
+        "exit_segment": 0.7818650793650793,
+        "turnaround_segment": 0.9251587301587302
+      },
+      "critical_readiness_branch_counts": {
+        "Pharmacy + billing": 396,
+        "Summary": 3
+      }
+    }
+  },
+  "by_specialty": {
+    "General medicine": {
+      "records": 263,
+      "mean_exit_hours": 6.202358048162231,
+      "median_exit_hours": 5.8678333333333335,
+      "p90_exit_hours": 8.802766666666667,
+      "mean_bed_ready_hours": 7.131065906210393,
+      "p90_bed_ready_hours": 9.850100000000001,
+      "mean_segments_hours": {
+        "readiness_segment": 3.90125855513308,
+        "insurer_segment": 1.5034923954372623,
+        "exit_segment": 0.7976070975918884,
+        "turnaround_segment": 0.9287078580481622
+      },
+      "critical_readiness_branch_counts": {
+        "Pharmacy + billing": 262,
+        "Summary": 1
+      }
+    },
+    "General surgery": {
+      "records": 218,
+      "mean_exit_hours": 6.109841743119266,
+      "median_exit_hours": 5.786,
+      "p90_exit_hours": 8.513100000000001,
+      "mean_bed_ready_hours": 7.024473241590214,
+      "p90_bed_ready_hours": 9.6422,
+      "mean_segments_hours": {
+        "readiness_segment": 3.9172912844036696,
+        "insurer_segment": 1.4141735474006116,
+        "exit_segment": 0.7783769113149847,
+        "turnaround_segment": 0.9146314984709479
+      },
+      "critical_readiness_branch_counts": {
+        "Pharmacy + billing": 215,
+        "Summary": 3
+      }
+    },
+    "Orthopaedics": {
+      "records": 119,
+      "mean_exit_hours": 6.393175070028011,
+      "median_exit_hours": 6.167666666666666,
+      "p90_exit_hours": 9.147599999999999,
+      "mean_bed_ready_hours": 7.2942100840336135,
+      "p90_bed_ready_hours": 9.978666666666667,
+      "mean_segments_hours": {
+        "readiness_segment": 3.951574229691877,
+        "insurer_segment": 1.6442268907563027,
+        "exit_segment": 0.7973739495798319,
+        "turnaround_segment": 0.9010350140056023
+      },
+      "critical_readiness_branch_counts": {
+        "Pharmacy + billing": 118,
+        "Summary": 1
+      }
+    }
+  },
+  "scenarios": {
+    "Conservative": {
+      "process": {
+        "records": 600,
+        "mean_exit_hours": 5.458581722222222,
+        "median_exit_hours": 5.223133333333333,
+        "p90_exit_hours": 7.630569166666667,
+        "mean_bed_ready_hours": 6.322270444444444,
+        "p90_bed_ready_hours": 8.5450725,
+        "mean_segments_hours": {
+          "readiness_segment": 3.346420472222222,
+          "insurer_segment": 1.375353611111111,
+          "exit_segment": 0.7368076388888889,
+          "turnaround_segment": 0.8636887222222221
+        },
+        "critical_readiness_branch_counts": {
+          "Pharmacy + billing": 593,
+          "Summary": 7
+        }
+      },
+      "financial": {
+        "released_hours_month": 481.45423333333326,
+        "additional_case_equivalents_month": 1.5010807177992722,
+        "gross_incremental_contribution_month_inr": 40445.755630993706,
+        "foregone_contribution_month_inr": 0.0,
+        "monthly_program_cost_inr": 35000,
+        "net_incremental_contribution_month_inr": 5445.755630993706,
+        "steady_state_annual_net_contribution_inr": 65349.067571924475,
+        "year_one_net_benefit_inr": -125765.32150555978,
+        "payback_month_within_year_one": null,
+        "max_affordable_monthly_cost_inr": 40445.755630993706,
+        "max_monthly_cost_for_year_one_break_even_inr": 24519.55654120335,
+        "detail": [
+          {
+            "specialty": "General medicine",
+            "released_hours_month": 210.97808333333333,
+            "usable_hours_month": 52.74452083333333,
+            "bed_capacity_case_equivalents": 0.7325627893518518,
+            "demand_cap_cases": 6.0,
+            "staff_cap_cases": 4,
+            "additional_case_equivalents_month": 0.7325627893518518,
+            "incremental_revenue_month_inr": 47616.581307870365,
+            "incremental_variable_cost_month_inr": 31500.199942129628,
+            "incremental_contribution_month_inr": 16116.381365740737,
+            "binding_constraint": "Reusable bed capacity"
+          },
+          {
+            "specialty": "General surgery",
+            "released_hours_month": 172.44314166666663,
+            "usable_hours_month": 43.11078541666666,
+            "bed_capacity_case_equivalents": 0.5132236359126983,
+            "demand_cap_cases": 5.0,
+            "staff_cap_cases": 4,
+            "additional_case_equivalents_month": 0.5132236359126983,
+            "incremental_revenue_month_inr": 43624.00905257935,
+            "incremental_variable_cost_month_inr": 28740.523611111104,
+            "incremental_contribution_month_inr": 14883.485441468245,
+            "binding_constraint": "Reusable bed capacity"
+          },
+          {
+            "specialty": "Orthopaedics",
+            "released_hours_month": 98.03300833333331,
+            "usable_hours_month": 24.50825208333333,
+            "bed_capacity_case_equivalents": 0.2552942925347222,
+            "demand_cap_cases": 4.0,
+            "staff_cap_cases": 3,
+            "additional_case_equivalents_month": 0.2552942925347222,
+            "incremental_revenue_month_inr": 28082.37217881944,
+            "incremental_variable_cost_month_inr": 18636.48335503472,
+            "incremental_contribution_month_inr": 9445.88882378472,
+            "binding_constraint": "Reusable bed capacity"
+          }
+        ]
+      }
+    },
+    "Base": {
+      "process": {
+        "records": 600,
+        "mean_exit_hours": 4.7138,
+        "median_exit_hours": 4.544041666666667,
+        "p90_exit_hours": 6.47969,
+        "mean_bed_ready_hours": 5.523072444444444,
+        "p90_bed_ready_hours": 7.393913333333333,
+        "mean_segments_hours": {
+          "readiness_segment": 2.779003611111111,
+          "insurer_segment": 1.251755,
+          "exit_segment": 0.6830413888888889,
+          "turnaround_segment": 0.8092724444444445
+        },
+        "critical_readiness_branch_counts": {
+          "Pharmacy + billing": 584,
+          "Summary": 16
+        }
+      },
+      "financial": {
+        "released_hours_month": 960.9730333333334,
+        "additional_case_equivalents_month": 5.992193535052911,
+        "gross_incremental_contribution_month_inr": 161457.62235449735,
+        "foregone_contribution_month_inr": 0.0,
+        "monthly_program_cost_inr": 35000,
+        "net_incremental_contribution_month_inr": 126457.62235449735,
+        "steady_state_annual_net_contribution_inr": 1517491.4682539683,
+        "year_one_net_benefit_inr": 1023847.4123677248,
+        "payback_month_within_year_one": 4,
+        "max_affordable_monthly_cost_inr": 161457.62235449735,
+        "max_monthly_cost_for_year_one_break_even_inr": 120320.6176973104,
+        "detail": [
+          {
+            "specialty": "General medicine",
+            "released_hours_month": 420.8404833333334,
+            "usable_hours_month": 210.4202416666667,
+            "bed_capacity_case_equivalents": 2.922503356481482,
+            "demand_cap_cases": 6.0,
+            "staff_cap_cases": 4,
+            "additional_case_equivalents_month": 2.922503356481482,
+            "incremental_revenue_month_inr": 189962.71817129632,
+            "incremental_variable_cost_month_inr": 125667.64432870373,
+            "incremental_contribution_month_inr": 64295.073842592596,
+            "binding_constraint": "Reusable bed capacity"
+          },
+          {
+            "specialty": "General surgery",
+            "released_hours_month": 344.73575,
+            "usable_hours_month": 172.367875,
+            "bed_capacity_case_equivalents": 2.051998511904762,
+            "demand_cap_cases": 5.0,
+            "staff_cap_cases": 4,
+            "additional_case_equivalents_month": 2.051998511904762,
+            "incremental_revenue_month_inr": 174419.87351190476,
+            "incremental_variable_cost_month_inr": 114911.91666666667,
+            "incremental_contribution_month_inr": 59507.95684523809,
+            "binding_constraint": "Reusable bed capacity"
+          },
+          {
+            "specialty": "Orthopaedics",
+            "released_hours_month": 195.3968,
+            "usable_hours_month": 97.6984,
+            "bed_capacity_case_equivalents": 1.0176916666666667,
+            "demand_cap_cases": 4.0,
+            "staff_cap_cases": 3,
+            "additional_case_equivalents_month": 1.0176916666666667,
+            "incremental_revenue_month_inr": 111946.08333333333,
+            "incremental_variable_cost_month_inr": 74291.49166666667,
+            "incremental_contribution_month_inr": 37654.59166666666,
+            "binding_constraint": "Reusable bed capacity"
+          }
+        ]
+      }
+    },
+    "Upside": {
+      "process": {
+        "records": 600,
+        "mean_exit_hours": 4.005042041666667,
+        "median_exit_hours": 3.985079166666667,
+        "p90_exit_hours": 5.448926666666668,
+        "mean_bed_ready_hours": 4.759898208333333,
+        "p90_bed_ready_hours": 6.219123333333334,
+        "mean_segments_hours": {
+          "readiness_segment": 2.2228907916666665,
+          "insurer_segment": 1.1528761111111112,
+          "exit_segment": 0.6292751388888889,
+          "turnaround_segment": 0.7548561666666667
+        },
+        "critical_readiness_branch_counts": {
+          "Pharmacy + billing": 561,
+          "Summary": 39
+        }
+      },
+      "financial": {
+        "released_hours_month": 1418.877575,
+        "additional_case_equivalents_month": 10.248763997395834,
+        "gross_incremental_contribution_month_inr": 287204.2679036458,
+        "foregone_contribution_month_inr": 0.0,
+        "monthly_program_cost_inr": 35000,
+        "net_incremental_contribution_month_inr": 252204.2679036458,
+        "steady_state_annual_net_contribution_inr": 3026451.21484375,
+        "year_one_net_benefit_inr": 2218440.5450846353,
+        "payback_month_within_year_one": 3,
+        "max_affordable_monthly_cost_inr": 287204.2679036458,
+        "max_monthly_cost_for_year_one_break_even_inr": 219870.0454237196,
+        "detail": [
+          {
+            "specialty": "General medicine",
+            "released_hours_month": 621.3753,
+            "usable_hours_month": 466.031475,
+            "bed_capacity_case_equivalents": 6.472659375,
+            "demand_cap_cases": 6.0,
+            "staff_cap_cases": 4,
+            "additional_case_equivalents_month": 4,
+            "incremental_revenue_month_inr": 260000,
+            "incremental_variable_cost_month_inr": 172000,
+            "incremental_contribution_month_inr": 88000,
+            "binding_constraint": "Staffed capacity"
+          },
+          {
+            "specialty": "General surgery",
+            "released_hours_month": 509.66048333333333,
+            "usable_hours_month": 382.2453625,
+            "bed_capacity_case_equivalents": 4.550540029761905,
+            "demand_cap_cases": 5.0,
+            "staff_cap_cases": 4,
+            "additional_case_equivalents_month": 4,
+            "incremental_revenue_month_inr": 340000,
+            "incremental_variable_cost_month_inr": 224000,
+            "incremental_contribution_month_inr": 116000,
+            "binding_constraint": "Staffed capacity"
+          },
+          {
+            "specialty": "Orthopaedics",
+            "released_hours_month": 287.84179166666667,
+            "usable_hours_month": 215.88134374999998,
+            "bed_capacity_case_equivalents": 2.2487639973958333,
+            "demand_cap_cases": 4.0,
+            "staff_cap_cases": 3,
+            "additional_case_equivalents_month": 2.2487639973958333,
+            "incremental_revenue_month_inr": 247364.03971354166,
+            "incremental_variable_cost_month_inr": 164159.77180989584,
+            "incremental_contribution_month_inr": 83204.26790364581,
+            "binding_constraint": "Reusable bed capacity"
+          }
+        ]
+      }
+    }
+  },
+  "single_interventions": [
+    {
+      "intervention": "billing_wait_reduction",
+      "released_hours_in_period": 412.97813333333335
+    },
+    {
+      "intervention": "pharmacy_wait_reduction",
+      "released_hours_in_period": 271.4358666666667
+    },
+    {
+      "intervention": "insurance_query_reduction",
+      "released_hours_in_period": 148.31833333333333
+    },
+    {
+      "intervention": "housekeeping_wait_reduction",
+      "released_hours_in_period": 65.29953333333333
+    },
+    {
+      "intervention": "exit_wait_reduction",
+      "released_hours_in_period": 64.51950000000001
+    }
+  ],
+  "demand_reuse_sensitivity": [
+    {
+      "demand_multiplier": 0,
+      "capacity_realisation": 0,
+      "net_monthly_contribution_inr": -35000.0
+    },
+    {
+      "demand_multiplier": 0,
+      "capacity_realisation": 0.25,
+      "net_monthly_contribution_inr": -35000.0
+    },
+    {
+      "demand_multiplier": 0,
+      "capacity_realisation": 0.5,
+      "net_monthly_contribution_inr": -35000.0
+    },
+    {
+      "demand_multiplier": 0,
+      "capacity_realisation": 0.75,
+      "net_monthly_contribution_inr": -35000.0
+    },
+    {
+      "demand_multiplier": 0.25,
+      "capacity_realisation": 0,
+      "net_monthly_contribution_inr": -35000.0
+    },
+    {
+      "demand_multiplier": 0.25,
+      "capacity_realisation": 0.25,
+      "net_monthly_contribution_inr": 45728.81117724867
+    },
+    {
+      "demand_multiplier": 0.25,
+      "capacity_realisation": 0.5,
+      "net_monthly_contribution_inr": 71250.0
+    },
+    {
+      "demand_multiplier": 0.25,
+      "capacity_realisation": 0.75,
+      "net_monthly_contribution_inr": 71250.0
+    },
+    {
+      "demand_multiplier": 0.5,
+      "capacity_realisation": 0,
+      "net_monthly_contribution_inr": -35000.0
+    },
+    {
+      "demand_multiplier": 0.5,
+      "capacity_realisation": 0.25,
+      "net_monthly_contribution_inr": 45728.81117724867
+    },
+    {
+      "demand_multiplier": 0.5,
+      "capacity_realisation": 0.5,
+      "net_monthly_contribution_inr": 126457.62235449735
+    },
+    {
+      "demand_multiplier": 0.5,
+      "capacity_realisation": 0.75,
+      "net_monthly_contribution_inr": 159981.8875
+    },
+    {
+      "demand_multiplier": 1,
+      "capacity_realisation": 0,
+      "net_monthly_contribution_inr": -35000.0
+    },
+    {
+      "demand_multiplier": 1,
+      "capacity_realisation": 0.25,
+      "net_monthly_contribution_inr": 45728.81117724867
+    },
+    {
+      "demand_multiplier": 1,
+      "capacity_realisation": 0.5,
+      "net_monthly_contribution_inr": 126457.62235449735
+    },
+    {
+      "demand_multiplier": 1,
+      "capacity_realisation": 0.75,
+      "net_monthly_contribution_inr": 198743.8227678571
+    }
+  ],
+  "billing_sensitivity": [
+    {
+      "foregone_contribution_per_hour_inr": 0,
+      "net_monthly_contribution_inr": 126457.62235449735
+    },
+    {
+      "foregone_contribution_per_hour_inr": 50,
+      "net_monthly_contribution_inr": 78408.97068783068
+    },
+    {
+      "foregone_contribution_per_hour_inr": 100,
+      "net_monthly_contribution_inr": 30360.319021164003
+    },
+    {
+      "foregone_contribution_per_hour_inr": 200,
+      "net_monthly_contribution_inr": -65736.98431216934
+    }
+  ],
+  "zero_demand": {
+    "released_hours_month": 960.9730333333334,
+    "additional_case_equivalents_month": 0,
+    "gross_incremental_contribution_month_inr": 0,
+    "foregone_contribution_month_inr": 0.0,
+    "monthly_program_cost_inr": 35000,
+    "net_incremental_contribution_month_inr": -35000.0,
+    "steady_state_annual_net_contribution_inr": -420000.0,
+    "year_one_net_benefit_inr": -510000.0,
+    "payback_month_within_year_one": null,
+    "max_affordable_monthly_cost_inr": 0,
+    "max_monthly_cost_for_year_one_break_even_inr": -7500.0,
+    "detail": [
+      {
+        "specialty": "General medicine",
+        "released_hours_month": 420.8404833333334,
+        "usable_hours_month": 210.4202416666667,
+        "bed_capacity_case_equivalents": 2.922503356481482,
+        "demand_cap_cases": 0,
+        "staff_cap_cases": 4,
+        "additional_case_equivalents_month": 0,
+        "incremental_revenue_month_inr": 0,
+        "incremental_variable_cost_month_inr": 0,
+        "incremental_contribution_month_inr": 0,
+        "binding_constraint": "Unmet demand"
+      },
+      {
+        "specialty": "General surgery",
+        "released_hours_month": 344.73575,
+        "usable_hours_month": 172.367875,
+        "bed_capacity_case_equivalents": 2.051998511904762,
+        "demand_cap_cases": 0,
+        "staff_cap_cases": 4,
+        "additional_case_equivalents_month": 0,
+        "incremental_revenue_month_inr": 0,
+        "incremental_variable_cost_month_inr": 0,
+        "incremental_contribution_month_inr": 0,
+        "binding_constraint": "Unmet demand"
+      },
+      {
+        "specialty": "Orthopaedics",
+        "released_hours_month": 195.3968,
+        "usable_hours_month": 97.6984,
+        "bed_capacity_case_equivalents": 1.0176916666666667,
+        "demand_cap_cases": 0,
+        "staff_cap_cases": 3,
+        "additional_case_equivalents_month": 0,
+        "incremental_revenue_month_inr": 0,
+        "incremental_variable_cost_month_inr": 0,
+        "incremental_contribution_month_inr": 0,
+        "binding_constraint": "Unmet demand"
+      }
+    ]
+  }
+}
