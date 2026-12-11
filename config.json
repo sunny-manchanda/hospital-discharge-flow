@@ -1,0 +1,37 @@
+{
+  "case_name": "Hospital Discharge Flow",
+  "data_status": "FULLY SYNTHETIC - independent portfolio case, not a client engagement",
+  "seed": 20261211,
+  "start_date": "2026-11-01",
+  "period_days": 30,
+  "records_per_day": 20,
+  "specialties": {
+    "General medicine": {"weight": 0.4, "incremental_los_days": 3.0, "net_revenue_per_case_inr": 65000, "variable_cost_per_case_inr": 43000, "unmet_demand_cases_month": 6, "staffed_capacity_cases_month": 4},
+    "General surgery": {"weight": 0.35, "incremental_los_days": 3.5, "net_revenue_per_case_inr": 85000, "variable_cost_per_case_inr": 56000, "unmet_demand_cases_month": 5, "staffed_capacity_cases_month": 4},
+    "Orthopaedics": {"weight": 0.25, "incremental_los_days": 4.0, "net_revenue_per_case_inr": 110000, "variable_cost_per_case_inr": 73000, "unmet_demand_cases_month": 4, "staffed_capacity_cases_month": 3}
+  },
+  "synthetic_generation": {
+    "insured_share": 0.65,
+    "summary_wait_median_min": 35,
+    "pharmacy_wait_median_min": 70,
+    "billing_wait_median_min": 80,
+    "insurance_wait_median_min": 50,
+    "insurance_query_probability": 0.38,
+    "insurance_query_median_min": 90,
+    "exit_wait_median_min": 25,
+    "housekeeping_wait_median_min": 25,
+    "lognormal_sigma": 0.55,
+    "late_clearance_wait_multiplier": 1.25
+  },
+  "scenarios": {
+    "Conservative": {"pharmacy_wait_reduction": 0.15, "billing_wait_reduction": 0.2, "insurance_query_reduction": 0.25, "exit_wait_reduction": 0.1, "housekeeping_wait_reduction": 0.1, "capacity_realisation": 0.25},
+    "Base": {"pharmacy_wait_reduction": 0.3, "billing_wait_reduction": 0.4, "insurance_query_reduction": 0.5, "exit_wait_reduction": 0.2, "housekeeping_wait_reduction": 0.2, "capacity_realisation": 0.5},
+    "Upside": {"pharmacy_wait_reduction": 0.45, "billing_wait_reduction": 0.6, "insurance_query_reduction": 0.7, "exit_wait_reduction": 0.3, "housekeeping_wait_reduction": 0.3, "capacity_realisation": 0.75}
+  },
+  "economics": {
+    "monthly_program_cost_inr": 35000,
+    "one_time_setup_inr": 90000,
+    "foregone_contribution_per_released_bed_hour_inr": 0,
+    "first_year_ramp": [0, 0.25, 0.5, 0.75, 1, 1, 1, 1, 1, 1, 1, 1]
+  }
+}
