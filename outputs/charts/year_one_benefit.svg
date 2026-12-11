@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="520" height="213" preserveAspectRatio="xMinYMin meet" viewBox="0 0 520 213" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="520" height="213"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-213)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="520" height="213" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="189" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,378) scale(1,-1)">Does the business case survive ramp-up?</text>
+			<text x="12" y="171" style="font-family: Helvetica; font-size: 9px;fill: rgb(36%,44%,50%); stroke:none;" transform="translate(0,342) scale(1,-1)">Synthetic scenario results</text>
+			<text x="12" y="142" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,284) scale(1,-1)">Conservative</text>
+			<rect x="185" y="137" width="265" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="185.0" y="137" width="14.217100415097462" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,30%,28%); fill-rule: evenodd;"/>
+			<text x="492.77" y="142" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,284) scale(1,-1)">-1.3</text>
+			<text x="12" y="106" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,212) scale(1,-1)">Base</text>
+			<rect x="185" y="101" width="265" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="199.21710041509746" y="101" width="115.74050220772617" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="490.54" y="106" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,212) scale(1,-1)">10.2</text>
+			<text x="12" y="70" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,140) scale(1,-1)">Upside</text>
+			<rect x="185" y="65" width="265" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="199.21710041509746" y="65" width="250.78289958490254" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="490.54" y="70" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,140) scale(1,-1)">22.2</text>
+			<path d="M 199.2171,43 L 199.2171,158 Z" style="stroke: rgb(36%,44%,50%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="12" y="18" style="font-family: Helvetica; font-size: 9px;fill: rgb(36%,44%,50%); stroke:none;" transform="translate(0,36) scale(1,-1)">INR lakh, year-one net benefit after setup and recurring program cost.</text>
+		</g>
+	</g>
+</svg>

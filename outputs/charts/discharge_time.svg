@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="520" height="249" preserveAspectRatio="xMinYMin meet" viewBox="0 0 520 249" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="520" height="249"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-249)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="520" height="249" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="225" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,450) scale(1,-1)">Clearance-to-exit time</text>
+			<text x="12" y="207" style="font-family: Helvetica; font-size: 9px;fill: rgb(36%,44%,50%); stroke:none;" transform="translate(0,414) scale(1,-1)">Synthetic scenario results</text>
+			<text x="12" y="178" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,356) scale(1,-1)">Baseline mean</text>
+			<rect x="185" y="173" width="265" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="185.0" y="173" width="185.8494702378374" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="496.1" y="178" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,356) scale(1,-1)">6.2</text>
+			<text x="12" y="142" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,284) scale(1,-1)">Base scenario mean</text>
+			<rect x="185" y="137" width="265" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="185.0" y="137" width="141.14954434427568" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="496.1" y="142" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,284) scale(1,-1)">4.7</text>
+			<text x="12" y="106" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,212) scale(1,-1)">Baseline P90</text>
+			<rect x="185" y="101" width="265" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="185.0" y="101" width="265.0" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="496.1" y="106" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,212) scale(1,-1)">8.8</text>
+			<text x="12" y="70" style="font-family: Helvetica; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,140) scale(1,-1)">Base scenario P90</text>
+			<rect x="185" y="65" width="265" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="185.0" y="65" width="194.02717361622467" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="496.1" y="70" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(14%,21%,28%); stroke:none;" transform="translate(0,140) scale(1,-1)">6.5</text>
+			<path d="M 185,43 L 185,194 Z" style="stroke: rgb(36%,44%,50%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="12" y="18" style="font-family: Helvetica; font-size: 9px;fill: rgb(36%,44%,50%); stroke:none;" transform="translate(0,36) scale(1,-1)">Hours after clinical clearance. Modelled reductions; no clinical time removed.</text>
+		</g>
+	</g>
+</svg>
